@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  --page: #10172a;
+  --panel: #18233b;
+  --muted: #a6b0c5;
+  --accent: #7c6cff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: radial-gradient(ellipse at top, #1d2b49 0, var(--page) 55%);
+  color: #f4f6fb;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.site-nav { background: rgba(13, 19, 34, .78); border-bottom: 1px solid rgba(255,255,255,.08); }
+.navbar-brand { letter-spacing: .02em; }
+.brand-mark { color: #a89dff; margin-right: .4rem; }
+.navbar-text { color: #a6b0c5; font-size: .9rem; }
+.hero-panel { padding: 2rem 1rem 1rem; }
+.hero-panel .lead { max-width: 650px; margin: .8rem auto 0; }
+.eyebrow, .game-type { color: #a89dff; font-size: .82rem; font-weight: 500; letter-spacing: .08em; }
+.game-card { overflow: hidden; color: #f4f6fb; background: rgba(24,35,59,.9); border: 1px solid rgba(255,255,255,.09); border-radius: 1rem; transition: transform .2s ease, border-color .2s ease; }
+.game-card:hover { transform: translateY(-5px); border-color: rgba(168,157,255,.55); }
+.game-art { position: relative; display: grid; min-height: 180px; place-items: center; overflow: hidden; }
+.game-art span { z-index: 1; font-size: 4.5rem; filter: drop-shadow(0 10px 15px rgba(0,0,0,.4)); }
+.game-art i, .game-art b { position: absolute; color: rgba(255,255,255,.8); font-size: 1.5rem; font-style: normal; }
+.game-art i { top: 20%; left: 22%; }
+.game-art b { right: 20%; bottom: 20%; }
+.art-space { background: radial-gradient(circle at 50% 50%, #304d80, #19294c 55%, #121a31); }
+.art-target { background: radial-gradient(circle at 50% 55%, #60483d, #382d42 55%, #1d2138); }
+.art-target span { color: #ff746f; font-size: 6rem; }
+.art-ghost { background: radial-gradient(circle at 50% 60%, #3c416a, #242644 52%, #171a31); }
+.art-ghost span { font-size: 5rem; }
+.game-card .card-body { padding: 1.35rem; }
+.game-card .card-text { min-height: 3.5rem; }
+.btn-primary { background-color: #6758e8; border-color: #6758e8; }
+.btn-primary:hover, .btn-primary:focus { background-color: #5849d2; border-color: #5849d2; }
+
+.game-shell { max-width: 1000px; }
+.game-heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.game-heading h1 { font-size: clamp(1.5rem, 4vw, 2.2rem); margin: .2rem 0; }
+.back-link { color: #c1bbff; text-decoration: none; }
+.back-link:hover { color: white; }
+.game-panel { padding: clamp(.75rem, 2vw, 1.25rem); background: rgba(24,35,59,.88); border: 1px solid rgba(255,255,255,.1); border-radius: 1rem; box-shadow: 0 20px 60px rgba(0,0,0,.18); }
+.game-hud { display: flex; justify-content: space-between; gap: .75rem; margin-bottom: .75rem; color: #dce3f2; font-size: .95rem; }
+.game-hud strong { color: #fff; }
+.game-canvas-wrap { position: relative; overflow: hidden; background: #10172a; border-radius: .75rem; }
+.game-canvas { display: block; width: 100%; aspect-ratio: 16 / 9; touch-action: none; }
+.game-overlay { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; background: rgba(10,15,28,.72); text-align: center; }
+.game-overlay[hidden] { display: none; }
+.overlay-content { max-width: 440px; }
+.overlay-content h2 { font-size: clamp(1.5rem, 5vw, 2.5rem); font-weight: 700; }
+.overlay-content p { color: #d0d7e8; }
+.control-hint { color: var(--muted); font-size: .9rem; }
+.touch-controls { display: flex; justify-content: center; align-items: center; gap: .75rem; flex-wrap: wrap; margin-top: .9rem; }
+.touch-controls .btn { min-width: 58px; min-height: 48px; font-size: 1.15rem; touch-action: none; user-select: none; }
+.touch-controls .fire-button { min-width: 106px; }
+.game-footer { color: var(--muted); font-size: .85rem; }
+
+@media (max-width: 575.98px) {
+  .hero-panel { padding-top: 1rem; }
+  .game-heading { align-items: flex-start; flex-direction: column; gap: .35rem; }
+  .game-hud { font-size: .85rem; }
+  .game-canvas { aspect-ratio: 4 / 3; }
+  .touch-controls { gap: .5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

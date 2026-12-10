@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ยานพิทักษ์จักรวาล | ด่านเกม</title>
+  <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/css/site.css" rel="stylesheet">
+</head>
+<body data-game="space">
+  <main class="container game-shell py-4 py-md-5">
+    <header class="game-heading mb-3">
+      <div><a class="back-link" href="../index.html">← กลับหน้าเลือกเกม</a><h1>🚀 ยานพิทักษ์จักรวาล</h1></div>
+      <div class="control-hint">เคลื่อนที่: A / D หรือ ← / → · ยิง: Space</div>
+    </header>
+    <section class="game-panel">
+      <div class="game-hud"><span>คะแนน <strong id="score">0</strong></span><span>พลังชีวิต <strong id="lives">♥ ♥ ♥</strong></span><span>สถิติ <strong id="best">0</strong></span></div>
+      <div class="game-canvas-wrap">
+        <canvas class="game-canvas" id="gameCanvas" aria-label="เกมยิงยานอวกาศ"></canvas>
+        <div class="game-overlay" id="gameOverlay">
+          <div class="overlay-content"><h2 id="overlayTitle">ปกป้องจักรวาล!</h2><p id="overlayText">หลบยานศัตรูและกดยิงเพื่อเอาชนะ เก็บคะแนนให้ได้มากที่สุด</p><button class="btn btn-primary btn-lg" id="startButton">เริ่มเกม</button></div>
+        </div>
+      </div>
+      <div class="touch-controls" aria-label="ปุ่มควบคุมเกม">
+        <button class="btn btn-outline-light" data-control="left" aria-label="เลื่อนไปทางซ้าย">←</button>
+        <button class="btn btn-outline-light" data-control="right" aria-label="เลื่อนไปทางขวา">→</button>
+        <button class="btn btn-primary fire-button" data-control="fire">ยิง ✦</button>
+      </div>
+      <p class="game-footer text-center mt-3 mb-0">กดปุ่มลูกศรหรือ A / D เพื่อเคลื่อนที่ และกด Space เพื่อยิง</p>
+    </section>
+  </main>
+  <script src="../assets/js/game.js"></script>
+</body>
+</html>

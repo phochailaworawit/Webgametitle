@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สนามประลองเป้า | ด่านเกม</title>
+  <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/css/site.css" rel="stylesheet">
+</head>
+<body data-game="target">
+  <main class="container game-shell py-4 py-md-5">
+    <header class="game-heading mb-3">
+      <div><a class="back-link" href="../index.html">← กลับหน้าเลือกเกม</a><h1>◎ สนามประลองเป้า</h1></div>
+      <div class="control-hint">เล็งแล้วคลิกหรือแตะเป้าให้โดน!</div>
+    </header>
+    <section class="game-panel">
+      <div class="game-hud"><span>คะแนน <strong id="score">0</strong></span><span>เวลา <strong id="timer">30</strong> วินาที</span><span>สถิติ <strong id="best">0</strong></span></div>
+      <div class="game-canvas-wrap">
+        <canvas class="game-canvas" id="gameCanvas" aria-label="เกมยิงเป้า"></canvas>
+        <div class="game-overlay" id="gameOverlay">
+          <div class="overlay-content"><h2 id="overlayTitle">เล็งให้แม่น!</h2><p id="overlayText">แตะหรือคลิกเป้าที่เคลื่อนที่ ยิ่งโดนกลางเป้ายิ่งได้คะแนนสูง</p><button class="btn btn-primary btn-lg" id="startButton">เริ่มเกม</button></div>
+        </div>
+      </div>
+      <div class="touch-controls"><span class="control-hint">แตะเป้าบนหน้าจอเพื่อยิง</span></div>
+      <p class="game-footer text-center mt-3 mb-0">ทำคะแนนให้ได้มากที่สุดภายใน 30 วินาที</p>
+    </section>
+  </main>
+  <script src="../assets/js/game.js"></script>
+</body>
+</html>

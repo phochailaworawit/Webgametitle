@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>หนีผีในสุสาน | ด่านเกม</title>
+  <link href="../bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/css/site.css" rel="stylesheet">
+</head>
+<body data-game="ghost">
+  <main class="container game-shell py-4 py-md-5">
+    <header class="game-heading mb-3">
+      <div><a class="back-link" href="../index.html">← กลับหน้าเลือกเกม</a><h1>👻 หนีผีในสุสาน</h1></div>
+      <div class="control-hint">กระโดด: Space / ↑ · เปลี่ยนเลน: ← / →</div>
+    </header>
+    <section class="game-panel">
+      <div class="game-hud"><span>ระยะทาง <strong id="score">0</strong> ม.</span><span>เวลา <strong id="timer">0</strong> วิ</span><span>สถิติ <strong id="best">0</strong> ม.</span></div>
+      <div class="game-canvas-wrap">
+        <canvas class="game-canvas" id="gameCanvas" aria-label="เกมวิ่งหนีผี"></canvas>
+        <div class="game-overlay" id="gameOverlay">
+          <div class="overlay-content"><h2 id="overlayTitle">วิ่งหนีผี!</h2><p id="overlayText">กระโดดข้ามหลุมศพและสลับเลนหลบผี วิ่งให้นานที่สุด!</p><button class="btn btn-primary btn-lg" id="startButton">เริ่มวิ่ง</button></div>
+        </div>
+      </div>
+      <div class="touch-controls" aria-label="ปุ่มควบคุมเกม">
+        <button class="btn btn-outline-light" data-control="left" aria-label="เปลี่ยนไปเลนซ้าย">← เลน</button>
+        <button class="btn btn-primary fire-button" data-control="jump">กระโดด ↑</button>
+        <button class="btn btn-outline-light" data-control="right" aria-label="เปลี่ยนไปเลนขวา">เลน →</button>
+      </div>
+      <p class="game-footer text-center mt-3 mb-0">ผีตามมาเรื่อย ๆ ระวังสิ่งกีดขวางและอย่าชนติดกัน!</p>
+    </section>
+  </main>
+  <script src="../assets/js/game.js"></script>
+</body>
+</html>
